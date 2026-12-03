@@ -1,0 +1,12 @@
+[{
+  "modid": "prideragdolls",
+  "name": "Pride Ragdolls",
+  "description": "Ragdoll physics for Forge 1.12.2 / Cleanroom: tumbling corpses, knock-downs from big hits, explosions and long falls, and Create Legacy+ fans that blow you away. Our own verlet limb physics, works with any mob that uses a normal model.",
+  "version": "${version}",
+  "mcversion": "1.12.2",
+  "url": "",
+  "authorList": ["crunkazcanbe"],
+  "credits": "Inspired by Sable: Ragdolls (Apache-2.0); no code copied. Made with AI (Claude Opus 5.5), directed by Josie.",
+  "logoFile": "",
+  "dependencies": []
+}]
